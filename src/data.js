@@ -1,13 +1,13 @@
 // All portfolio content lives here. Edit this file to update the site.
 export const profile = {
   name: "Rija Kawar Magar",
-  title: "BSc IT Student | Java Developer",
+  title: "BSc IT Student | Frontend Developer",
   location: "Kathmandu, Nepal",
   email: "riza.magar07@gmail.com",
   github: "https://github.com/rizamagar07",
   linkedin: "https://www.linkedin.com/in/rija-kawar-magar-2500b239a",
-  summary:
-    "BSc (Hons) IT student and Java developer with hands-on project experience in Java and object-oriented application development. Familiar with Spring Boot, React.js, JavaScript, SQL, MySQL and MongoDB, with coursework in web development and databases. Seeking an internship or entry-level opportunity in backend, full-stack, frontend, QA/software testing, or SQL/database-focused roles.",
+    summary:
+    "BSc (Hons) IT student focused on front-end development, with hands-on experience building responsive websites with HTML5, CSS3, JavaScript and React.js. Comfortable with Flexbox, CSS Grid, media queries and DOM manipulation, and uses Git and GitHub for version control. Seeking a Front-End Developer internship to keep learning new technologies and contribute to real projects.",
 };
 
 export const skills = [
