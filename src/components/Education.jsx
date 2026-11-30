@@ -8,7 +8,6 @@ export default function Education() {
         <div className="card">
           <h3>{education.degree}</h3>
           <p className="meta">{education.school} · {education.years}</p>
-          <p>Coursework: {education.coursework}</p>
         </div>
         <div className="card">
           <h3>Certifications</h3>
